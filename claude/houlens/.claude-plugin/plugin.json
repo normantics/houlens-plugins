@@ -1,7 +1,7 @@
 {
   "name": "houlens",
   "displayName": "法レンズ",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "AIエージェントの検索と読解に最適化した、日本の判例と条文の検索サービス「法レンズ」にClaudeをつなぎます。Claudeが手掛かりをもとに自分で調査を組み立て、あなたは回答の根拠を原文で確かめられます。",
   "author": {
     "name": "Normantics Inc.",
@@ -17,7 +17,7 @@
     "japan",
     "mcp"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://houlens.jp/connect",
   "supportUrl": "https://houlens.jp/company/contact",
   "privacyPolicyUrl": "https://houlens.jp/privacy",
