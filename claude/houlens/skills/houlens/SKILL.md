@@ -59,7 +59,8 @@ description: 法レンズ (houlens) のMCPツールで日本の判例と条文�
 - 0件の応答には収録範囲 (coverage) が載るので、それを添えて限界を報告する。0件の報告のために `get_coverage` を別に呼ばなくてよい。結果は返ったが期待する判例が無いときと、収録範囲そのものを問われたときは `get_coverage` を使う
 - 0件の応答の `next_actions` は、そのまま渡せる引数つきの次の呼び出しの案である
 - `alerts` の code と note は、その応答にだけ成り立つ事情を書いている。結果を読む前に目を通す
-- `mode` が keyword の応答の `count_scope` にある `keyword_matches` は、収録全体でその語に当たった判例の件数である。返した件数と同じなら全件の excerpt を読み、多いときは `limit` を上げる
+- `mode` が keyword か hybrid の応答の `count_scope` は、キーワードに当たった判例の件数を示す。数え切れたときは `keyword_matches` に収録全体での件数が入るので、返した件数と同じなら全件の excerpt を読み、多いときは `limit` を上げる
+- キーワードに当たった判例が候補の上限を超えると、`count_scope` に `keyword_rerank_pool` が付き、数え切れないときは `keyword_matches` の代わりに下限の `keyword_matches_at_least` が付く。返した結果は収録全体の一致の上位とは限らない (`alerts` の keyword_matches_exceed_rerank_pool がその旨を書く)。このときは、`keywords_match` を all にしてキーワードを1つ足すか、`date_from`、`date_to`、`court_category` で範囲を1つ区切るかを1段ずつ試し、件数を見ながら絞っていける。一度に大きく絞ると判決文で別の言い方をしている判例まで落ちるので、件数が0件や数件まで減ったら1段戻せば、その段で落とした判例を拾い直せる
 - `score` は意味の近さで、法的な論点の一致ではない。抜粋を読んで関連を確かめる
 
 ## 書き下した query で検索し直す
