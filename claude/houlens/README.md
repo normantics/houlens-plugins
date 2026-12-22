@@ -6,7 +6,7 @@
 
 法レンズは、資料と一緒に、次に何を調べるとよいかの手掛かりも返します。そのためClaudeは、届いた資料を読みながら、次の検索や読む箇所を自分で選び、調査を組み立てていけます。あなたは、回答の根拠を原文で確かめられます。
 
-プラグインは、法レンズのMCPサーバ `https://houlens.jp/api/mcp` と、そのツールの使い方をClaudeに教えるスキルを追加します。スキルを入れると、Claudeは判例を特定してから言及し、裁判所・言渡日・事件番号と法レンズの判例IDを添え、判決文の実文を引用します。検索が0件のときも、判例が存在しないとは断定しません。
+プラグインは、法レンズのMCPサーバ `https://houlens.jp/api/mcp` と、調査の進め方をClaudeに渡すスキルを追加します。スキルは、判決を読んで見つけた事実や言葉から次の検索を作ること、結論の分かれた裁判例を読み比べること、見立てを崩す判決も探すことを、使う道具と一緒に書いています。何を調べ、どの道具を使い、いつ終えるかは、Claudeが決めます。
 
 ### houlens.jp へ送る情報
 
@@ -25,7 +25,7 @@
 
 This plugin connects Claude to Houlens (法レンズ), a search service for Japanese case law and statutes run by Normantics Inc. Houlens is built for the search and reading done by AI agents. Along with each result, it returns cues for what to look at next, so Claude can choose its next search or the next part of a decision to read and build the research step by step. You can check the grounds of each answer in the source text.
 
-The plugin adds the Houlens remote MCP server at `https://houlens.jp/api/mcp` and a skill that teaches Claude how to use its tools. With the skill, Claude identifies each decision before citing it, adds the court, date of decision, case number, and Houlens case ID, quotes the actual text of the decision, and does not claim that a decision does not exist when a search returns no results.
+The plugin adds the Houlens remote MCP server at `https://houlens.jp/api/mcp` and a skill on how to carry the research forward. The skill describes building the next search from the facts and wording found in a decision, comparing decisions that came out differently, and looking for the decision that would weaken the current view, along with the tools for each. Claude decides what to look into, which tools to use, and when to stop.
 
 ### What the plugin sends to houlens.jp
 
