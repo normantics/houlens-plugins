@@ -8,6 +8,8 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://houlens.jp/mcp-auth/authorize",
+            "tokenUrl": "https://houlens.jp/api/mcp-auth/token",
             "client": {
               "mode": "cimd"
             }
